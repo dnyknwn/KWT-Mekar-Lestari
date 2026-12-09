@@ -232,15 +232,16 @@
         </p>
       </div>
 
-      <!-- Storytelling Flow Container -->
-      <div class="relative border-l border-stone-200 ml-2 sm:ml-4 space-y-16 sm:space-y-20 py-2">
+      <!-- Storytelling Chapters Container (Tanpa Latar Belakang / Tanpa Bingkai) -->
+      <div class="space-y-16 sm:space-y-24">
 
-        <!-- BABAK 1 (2018) -->
-        <div class="relative pl-6 sm:pl-10">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
-            <!-- Kiri (Desktop) / Atas (Mobile): Slider Foto Tanpa Bingkai -->
-            <div class="lg:col-span-5">
-              <div class="h-56 sm:h-64 rounded-2xl overflow-hidden bg-stone-100">
+        <!-- BABAK 1 (2018): Desktop Foto Kiri, Teks Kanan | Mobile Foto + 1/3 Teks Kanan, Sisa Teks di Bawah -->
+        <article>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 items-center">
+
+            <!-- Blok Atas di Mobile (Foto 2/3 + Teks Pembuka 1/3) | Kiri di Desktop -->
+            <div class="lg:col-span-5 grid grid-cols-3 lg:block gap-3 items-start">
+              <div class="col-span-2 lg:col-span-1 h-44 sm:h-64 rounded-2xl overflow-hidden bg-stone-100">
                 <div id="timelineSlider2018" class="flex h-full overflow-x-hidden scroll-smooth">
                   <img
                     src="images/foto_9.jpeg"
@@ -256,33 +257,50 @@
                   />
                 </div>
               </div>
+
+              <!-- 1/3 Lebar di Sisi Kanan Foto (Khusus Mobile) -->
+              <div class="col-span-1 lg:hidden space-y-1.5 pt-0.5">
+                <span class="inline-block px-2 py-0.5 bg-emerald-100 text-kwtDark font-bold text-[10px] rounded-full">
+                  2018
+                </span>
+                <h3 class="font-heading font-bold text-sm leading-snug text-kwtTextDark">
+                  Awal Langkah KWT Mekar Lestari
+                </h3>
+                <p class="text-stone-600 text-xs leading-snug line-clamp-4">
+                  Bermula dari pekarangan warga Kwarasan menjadi lumbung gizi keluarga.
+                </p>
+              </div>
             </div>
 
-            <!-- Kanan (Desktop) / Bawah (Mobile): Tahun di Samping Judul + Narasi -->
+            <!-- Cerita (Sisa Paragraf di Bawah pada Mobile | Kolom Kanan Penuh pada Desktop) -->
             <div class="lg:col-span-7 space-y-3">
-              <div class="flex flex-wrap items-baseline gap-3">
-                <span class="font-heading font-extrabold text-xl sm:text-2xl text-kwtAccent">2018</span>
-                <h3 class="font-heading font-bold text-xl sm:text-2xl text-kwtTextDark">
-                  Awal Langkah KWT Mekar Lestari
+              <div class="hidden lg:block space-y-2">
+                <span class="inline-block px-3 py-1 bg-emerald-100 text-kwtDark font-bold text-xs rounded-full">
+                  2018 • Babak 01: Awal Mula
+                </span>
+                <h3 class="font-heading font-bold text-2xl text-kwtTextDark">
+                  Lahirnya KWT Mekar Lestari dari Pekarangan
                 </h3>
               </div>
               <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
                 Berawal dari pertemuan warga Padukuhan Kwarasan, Nogotirto, muncul tekad bersama untuk menjadikan pekarangan rumah sebagai lumbung kedua pemenuhan gizi keluarga.
-                Pada 9 September 2018, kami resmi melembagakan gerakan ini di bawah kepemimpinan Ibu Riyanti dengan nama Kelompok Wanita Tani (KWT) Mekar Lestari[cite: 3].
+                Pada 9 September 2018, kami resmi melembagakan gerakan ini di bawah kepemimpinan Ibu Riyanti dengan nama Kelompok Wanita Tani (KWT) Mekar Lestari.
               </p>
               <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
-                Berazaskan kekeluargaan, maju bersama, dan migunani, wadah ini kami buka bagi ibu-ibu dan remaja putri untuk belajar budidaya sayur, tanaman obat keluarga (TOGA), hingga mengolah hasil panen demi kesejahteraan bersama[cite: 3].
+                Berazaskan kekeluargaan, maju bersama, dan migunani, wadah ini kami buka bagi ibu-ibu dan remaja putri untuk belajar budidaya sayur, tanaman obat keluarga (TOGA), hingga mengolah hasil panen demi kesejahteraan bersama.
               </p>
             </div>
-          </div>
-        </div>
 
-        <!-- BABAK 2 (2022) -->
-        <div class="relative pl-6 sm:pl-10">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
-            <!-- Kiri (Desktop) / Atas (Mobile): Slider Foto Tanpa Bingkai -->
-            <div class="lg:col-span-5">
-              <div class="h-56 sm:h-64 rounded-2xl overflow-hidden bg-stone-100">
+          </div>
+        </article>
+
+        <!-- BABAK 2 (2022): Desktop Foto Kanan, Teks Kiri | Mobile Foto + 1/3 Teks Kanan, Sisa Teks di Bawah -->
+        <article>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 items-center">
+
+            <!-- Blok Foto + 1/3 Teks Kanan di Mobile | Kanan di Desktop -->
+            <div class="lg:col-span-5 lg:order-2 grid grid-cols-3 lg:block gap-3 items-start">
+              <div class="col-span-2 lg:col-span-1 h-44 sm:h-64 rounded-2xl overflow-hidden bg-stone-100">
                 <div id="timelineSlider2022" class="flex h-full overflow-x-hidden scroll-smooth">
                   <img
                     src="images/foto_3.jpeg"
@@ -298,32 +316,49 @@
                   />
                 </div>
               </div>
+
+              <!-- 1/3 Lebar di Sisi Kanan Foto (Khusus Mobile) -->
+              <div class="col-span-1 lg:hidden space-y-1.5 pt-0.5">
+                <span class="inline-block px-2 py-0.5 bg-amber-100 text-amber-900 font-bold text-[10px] rounded-full">
+                  2022
+                </span>
+                <h3 class="font-heading font-bold text-sm leading-snug text-kwtTextDark">
+                  Juara 2 Tanam Cabai Bupati Cup
+                </h3>
+                <p class="text-stone-600 text-xs leading-snug line-clamp-4">
+                  Buah ketekunan dan pendampingan budidaya di Sleman.
+                </p>
+              </div>
             </div>
 
-            <!-- Kanan (Desktop) / Bawah (Mobile): Tahun di Samping Judul + Narasi -->
-            <div class="lg:col-span-7 space-y-3">
-              <div class="flex flex-wrap items-baseline gap-3">
-                <span class="font-heading font-extrabold text-xl sm:text-2xl text-kwtAccent">2022</span>
-                <h3 class="font-heading font-bold text-xl sm:text-2xl text-kwtTextDark">
+            <!-- Cerita -->
+            <div class="lg:col-span-7 lg:order-1 space-y-3">
+              <div class="hidden lg:block space-y-2">
+                <span class="inline-block px-3 py-1 bg-amber-100 text-amber-900 font-bold text-xs rounded-full">
+                  2022 • Babak 02: Buah Ketekunan
+                </span>
+                <h3 class="font-heading font-bold text-2xl text-kwtTextDark">
                   Juara 2 Lomba Tanam Cabai Bupati Cup
                 </h3>
               </div>
               <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
-                Sejalan dengan tekad kami untuk menjadi kelompok yang mandiri, kreatif, dan inovatif, kami terus mengasah keterampilan budidaya melalui pendampingan intensif dari Dinas Pertanian Kabupaten Sleman[cite: 3].
+                Sejalan dengan tekad kami untuk menjadi kelompok yang mandiri, kreatif, dan inovatif, kami terus mengasah keterampilan budidaya melalui pendampingan intensif dari Dinas Pertanian Kabupaten Sleman.
               </p>
               <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
-                Ketekunan dan kekompakan ibu-ibu di kebun akhirnya membuahkan hasil manis lewat raihan Juara 2 Lomba Tanam Cabai Bupati Cup tingkat Kabupaten Sleman. Prestasi ini menjadi penyemangat bagi kami bahwa kerja sama dari rumah mampu melahirkan karya yang membanggakan warga Kwarasan[cite: 3].
+                Ketekunan dan kekompakan ibu-ibu di kebun akhirnya membuahkan hasil manis lewat raihan Juara 2 Lomba Tanam Cabai Bupati Cup tingkat Kabupaten Sleman. Prestasi ini menjadi penyemangat bagi kami bahwa kerja sama dari rumah mampu melahirkan karya yang membanggakan warga Kwarasan.
               </p>
             </div>
-          </div>
-        </div>
 
-        <!-- BABAK 3 (2023) -->
-        <div class="relative pl-6 sm:pl-10">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
-            <!-- Kiri (Desktop) / Atas (Mobile): Slider Foto Tanpa Bingkai -->
-            <div class="lg:col-span-5">
-              <div class="h-56 sm:h-64 rounded-2xl overflow-hidden bg-stone-100">
+          </div>
+        </article>
+
+        <!-- BABAK 3 (2023): Desktop Foto Kiri, Teks Kanan | Mobile Foto + 1/3 Teks Kanan, Sisa Teks di Bawah -->
+        <article>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 items-center">
+
+            <!-- Blok Foto + 1/3 Teks Kanan di Mobile | Kiri di Desktop -->
+            <div class="lg:col-span-5 grid grid-cols-3 lg:block gap-3 items-start">
+              <div class="col-span-2 lg:col-span-1 h-44 sm:h-64 rounded-2xl overflow-hidden bg-stone-100">
                 <div id="timelineSliderKebangkitan" class="flex h-full overflow-x-hidden scroll-smooth">
                   <img
                     src="images/foto_11.jpeg"
@@ -345,33 +380,50 @@
                   />
                 </div>
               </div>
+
+              <!-- 1/3 Lebar di Sisi Kanan Foto (Khusus Mobile) -->
+              <div class="col-span-1 lg:hidden space-y-1.5 pt-0.5">
+                <span class="inline-block px-2 py-0.5 bg-emerald-100 text-kwtDark font-bold text-[10px] rounded-full">
+                  2023
+                </span>
+                <h3 class="font-heading font-bold text-sm leading-snug text-kwtTextDark">
+                  “Babat Alas” Lahan TKD
+                </h3>
+                <p class="text-stone-600 text-xs leading-snug line-clamp-4">
+                  Menata lahan 1.200 m² menjadi ekosistem pertanian terpadu.
+                </p>
+              </div>
             </div>
 
-            <!-- Kanan (Desktop) / Bawah (Mobile): Tahun di Samping Judul + Narasi -->
+            <!-- Cerita -->
             <div class="lg:col-span-7 space-y-3">
-              <div class="flex flex-wrap items-baseline gap-3">
-                <span class="font-heading font-extrabold text-xl sm:text-2xl text-kwtAccent">2023</span>
-                <h3 class="font-heading font-bold text-xl sm:text-2xl text-kwtTextDark">
-                  "Babat Alas" Ulang di Lahan TKD
+              <div class="hidden lg:block space-y-2">
+                <span class="inline-block px-3 py-1 bg-emerald-100 text-kwtDark font-bold text-xs rounded-full">
+                  2023 • Babak 03: Lahan TKD 1.200 m²
+                </span>
+                <h3 class="font-heading font-bold text-2xl text-kwtTextDark">
+                  “Babat Alas” Ulang Menuju Pertanian Terpadu
                 </h3>
               </div>
               <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
                 Memasuki pertengahan tahun 2023, kami memberanikan diri melangkah ke babak baru dengan menata lahan Tanah Kas Desa (TKD) seluas 1.200 m² di samping Balai RW 09 Kwarasan.
-                Perjuangan "babat alas" ulang ini dapat terwujud berkat fasilitasi Pemerintah Kalurahan Nogotirto serta dukungan pendampingan dari Dinas Pertanian dan BAZNAS Sleman[cite: 3].
+                Perjuangan “babat alas” ulang ini dapat terwujud berkat fasilitasi Pemerintah Kalurahan Nogotirto serta dukungan pendampingan dari Dinas Pertanian dan BAZNAS Sleman.
               </p>
               <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
-                Dari lahan yang kami buka dan bersihkan bergotong royong, perlahan kami memadukan kebun hortikultura dan peternakan ayam petelur sebagai ekosistem pertanian terpadu[cite: 3].
+                Dari lahan yang kami buka dan bersihkan bergotong royong, perlahan kami memadukan kebun hortikultura dan peternakan ayam petelur sebagai ekosistem pertanian terpadu.
               </p>
             </div>
-          </div>
-        </div>
 
-        <!-- BABAK 4 (2026) -->
-        <div class="relative pl-6 sm:pl-10">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
-            <!-- Kiri (Desktop) / Atas (Mobile): Slider Foto Tanpa Bingkai -->
-            <div class="lg:col-span-5">
-              <div class="h-56 sm:h-64 rounded-2xl overflow-hidden bg-stone-100">
+          </div>
+        </article>
+
+        <!-- BABAK 4 (2026): Desktop Foto Kanan, Teks Kiri | Mobile Foto + 1/3 Teks Kanan, Sisa Teks di Bawah -->
+        <article>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 items-center">
+
+            <!-- Blok Foto + 1/3 Teks Kanan di Mobile | Kanan di Desktop -->
+            <div class="lg:col-span-5 lg:order-2 grid grid-cols-3 lg:block gap-3 items-start">
+              <div class="col-span-2 lg:col-span-1 h-44 sm:h-64 rounded-2xl overflow-hidden bg-stone-100">
                 <div id="timelineSliderEduwisata" class="flex h-full overflow-x-hidden scroll-smooth">
                   <img
                     src="images/foto_13.jpeg"
@@ -393,26 +445,42 @@
                   />
                 </div>
               </div>
+
+              <!-- 1/3 Lebar di Sisi Kanan Foto (Khusus Mobile) -->
+              <div class="col-span-1 lg:hidden space-y-1.5 pt-0.5">
+                <span class="inline-block px-2 py-0.5 bg-amber-100 text-amber-900 font-bold text-[10px] rounded-full">
+                  2026
+                </span>
+                <h3 class="font-heading font-bold text-sm leading-snug text-kwtTextDark">
+                  Eduwisata Ramah Anak
+                </h3>
+                <p class="text-stone-600 text-xs leading-snug line-clamp-4">
+                  Kurikulum belajar langsung di alam bagi siswa TK dan SD.
+                </p>
+              </div>
             </div>
 
-            <!-- Kanan (Desktop) / Bawah (Mobile): Tahun di Samping Judul + Narasi -->
-            <div class="lg:col-span-7 space-y-3">
-              <div class="flex flex-wrap items-baseline gap-3">
-                <span class="font-heading font-extrabold text-xl sm:text-2xl text-kwtAccent">2026</span>
-                <h3 class="font-heading font-bold text-xl sm:text-2xl text-kwtTextDark">
+            <!-- Cerita -->
+            <div class="lg:col-span-7 lg:order-1 space-y-3">
+              <div class="hidden lg:block space-y-2">
+                <span class="inline-block px-3 py-1 bg-amber-100 text-amber-900 font-bold text-xs rounded-full">
+                  2026 • Babak 04: Eduwisata Anak
+                </span>
+                <h3 class="font-heading font-bold text-2xl text-kwtTextDark">
                   Membuka Ruang Eduwisata Ramah Anak
                 </h3>
               </div>
               <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
                 Kebun yang kami rawat sehari-hari rupanya menarik perhatian banyak TK dan SD di sekitar Gamping untuk mengajak siswanya belajar langsung di alam.
-                Menyambut antusiasme tersebut, pada tahun 2026 bersama tim pendamping menyusun kurikulum eduwisata yang disesuaikan dengan jenjang usia anak[cite: 3].
+                Menyambut antusiasme tersebut, pada tahun 2026 bersama tim pendamping menyusun kurikulum eduwisata yang disesuaikan dengan jenjang usia anak.
               </p>
               <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
-                Mulai dari mengenal tanaman, menanam bibit, memanen sayur, hingga memberi makan ternak dan ikan, kami berharap kebun ini terus tumbuh sebagai ruang belajar hidup yang migunani bagi generasi masa depan[cite: 3].
+                Mulai dari mengenal tanaman, menanam bibit, memanen sayur, hingga memberi makan ternak dan ikan, kami berharap kebun ini terus tumbuh sebagai ruang belajar hidup yang migunani bagi generasi masa depan.
               </p>
             </div>
+
           </div>
-        </div>
+        </article>
 
       </div>
 

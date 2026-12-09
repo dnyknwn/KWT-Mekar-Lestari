@@ -686,23 +686,51 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
               
             <!-- Input 2: Tanggal Kunjungan -->
-              <div class="min-w-0">
-                <label for="tanggal_kunjungan" class="block text-sm font-bold text-stone-700 mb-2">
-                  Rencana Tanggal Kunjungan <span class="text-red-500">*</span>
-                </label>
-                <div class="flex items-center w-full min-w-0 rounded-xl border border-stone-300 focus-within:ring-2 focus-within:ring-kwtAccent focus-within:border-transparent bg-stone-50/50 px-3 py-2.5 sm:py-3 transition-all">
-                  <i class="fa-solid fa-calendar-day text-stone-400 text-sm mr-2.5 shrink-0"></i>
-                  <input 
-                    type="date" 
-                    id="tanggal_kunjungan" 
+            <div class="min-w-0">
+              <label for="tanggal_kunjungan" class="block text-sm font-bold text-stone-700 mb-2">
+                Rencana Tanggal Kunjungan <span class="text-red-500">*</span>
+              </label>
+
+              <div class="relative flex items-center w-full min-w-0 rounded-xl border border-stone-300 focus-within:ring-2 focus-within:ring-kwtAccent focus-within:border-transparent bg-stone-50/50 px-3 py-2.5 sm:py-3 transition-all">
+                <i class="fa-solid fa-calendar-day text-stone-400 text-sm mr-2.5 shrink-0"></i>
+
+                <div class="relative flex-1 min-w-0">
+                  <span
+                    id="tanggal-label"
+                    class="pointer-events-none absolute inset-y-0 left-0 flex items-center text-sm text-stone-400 bg-stone-50/50 pr-2 truncate w-full"
+                  >
+                    Pilih Tanggal (dd/mm/yyyy)
+                  </span>
+
+                  <input
+                    type="date"
+                    id="tanggal_kunjungan"
                     name="tanggal_kunjungan"
-                    placeholder="Pilih Tanggal" 
-                    class="flex-1 min-w-0 w-full bg-transparent text-stone-800 text-sm focus:outline-none"
+                    onchange="updateTanggalLabel(this)"
+                    class="appearance-none block min-w-0 w-full bg-transparent text-transparent text-sm leading-5 focus:outline-none"
                     required
                   />
                 </div>
-                <p id="err-tanggal" class="hidden text-xs text-red-500 mt-1 font-medium">Rencana tanggal kunjungan wajib diisi.</p>
               </div>
+
+              <p id="err-tanggal" class="hidden text-xs text-red-500 mt-1 font-medium">Rencana tanggal kunjungan wajib diisi.</p>
+            </div>
+
+            <script>
+            function updateTanggalLabel(input) {
+              const label = document.getElementById('tanggal-label');
+              if (input.value) {
+                const [tahun, bulan, hari] = input.value.split('-');
+                label.textContent = `${hari}/${bulan}/${tahun}`;
+                label.classList.remove('text-stone-400');
+                label.classList.add('text-stone-800', 'font-medium');
+              } else {
+                label.textContent = 'Pilih Tanggal (dd/mm/yyyy)';
+                label.classList.remove('text-stone-800', 'font-medium');
+                label.classList.add('text-stone-400');
+              }
+            }
+            </script>
 
               <!-- Input 3: Jumlah Rombongan -->
               <div>

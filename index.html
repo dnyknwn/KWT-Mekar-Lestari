@@ -685,25 +685,23 @@
             <!-- Input Grid (Tanggal Kunjungan & Jumlah Tamu) -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
               
-              <!-- Input 2: Tanggal Kunjungan -->
-            <div class="min-w-0">
-              <label for="tanggal_kunjungan" class="block text-sm font-bold text-stone-700 mb-2">
-                Rencana Tanggal Kunjungan <span class="text-red-500">*</span>
-              </label>
-              <div class="relative w-full">
-                <div class="absolute inset-y-0 left-0 pl-3 sm:pl-3.5 flex items-center pointer-events-none text-stone-400">
-                  <i class="fa-solid fa-calendar-day text-sm"></i>
+            <!-- Input 2: Tanggal Kunjungan -->
+              <div class="min-w-0">
+                <label for="tanggal_kunjungan" class="block text-sm font-bold text-stone-700 mb-2">
+                  Rencana Tanggal Kunjungan <span class="text-red-500">*</span>
+                </label>
+                <div class="flex items-center w-full min-w-0 rounded-xl border border-stone-300 focus-within:ring-2 focus-within:ring-kwtAccent focus-within:border-transparent bg-stone-50/50 px-3 py-2.5 sm:py-3 transition-all">
+                  <i class="fa-solid fa-calendar-day text-stone-400 text-sm mr-2.5 shrink-0"></i>
+                  <input 
+                    type="date" 
+                    id="tanggal_kunjungan" 
+                    name="tanggal_kunjungan"
+                    class="flex-1 min-w-0 w-full bg-transparent text-stone-800 text-sm focus:outline-none"
+                    required
+                  />
                 </div>
-                <input 
-                  type="date" 
-                  id="tanggal_kunjungan" 
-                  name="tanggal_kunjungan"
-                  class="block w-full min-w-0 max-w-full pl-9 sm:pl-10 pr-3 sm:pr-4 py-3.5 sm:py-3 rounded-xl border border-stone-300 focus:outline-none focus:ring-2 focus:ring-kwtAccent focus:border-transparent text-stone-800 text-sm transition-all bg-stone-50/50"
-                  required
-                />
+                <p id="err-tanggal" class="hidden text-xs text-red-500 mt-1 font-medium">Rencana tanggal kunjungan wajib diisi.</p>
               </div>
-              <p id="err-tanggal" class="hidden text-xs text-red-500 mt-1 font-medium">Rencana tanggal kunjungan wajib diisi.</p>
-            </div>
 
               <!-- Input 3: Jumlah Rombongan -->
               <div>

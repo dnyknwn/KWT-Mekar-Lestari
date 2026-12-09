@@ -1,11 +1,27 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth overflow-x-hidden">
+<html lang="id" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <!-- SEO & Metadata -->
   <title>KWT Mekar Lestari Kwarasan - Eduwisata Pertanian Terpadu Sleman</title>
+  <meta name="description" content="Website Resmi KWT Mekar Lestari Padukuhan Kwarasan, Nogotirto, Gamping. Pusat informasi ketahanan pangan, integrated farming, dan reservasi eduwisata anak.">
+  <meta name="keywords" content="KWT Mekar Lestari, Lumbung Mataraman Sleman, Eduwisata Kwarasan, Pertanian Terpadu Jogja, Reservasi Eduwisata Anak.">
+  <meta name="author" content="KWT Mekar Lestari Kwarasan">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- SEO Meta Tags -->
   <meta name="description" content="Website resmi KWT Mekar Lestari Padukuhan Kwarasan, Nogotirto, Gamping, Sleman. Kawasan Lumbung Mataraman dan Eduwisata Pertanian & Peternakan Terpadu berbasis pemberdayaan perempuan.">
   <meta name="keywords" content="KWT Mekar Lestari, KWT Mekar Lestari Kwarasan, Eduwisata Pertanian Sleman, Lumbung Mataraman Nogotirto, Outing Class Anak Gamping Sleman, Pertanian Terpadu Yogyakarta">
   <meta name="author" content="KWT Mekar Lestari Kwarasan">
@@ -18,17 +34,6 @@
   <meta property="og:image" content="https://github.io">
   <meta property="og:url" content="https://github.io">
   <meta property="og:type" content="website">
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  
-  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Tailwind Configuration for Theme Colors -->
   <script>
@@ -74,6 +79,7 @@
     }
   </style>
 </head>
+<!-- 1. Di <body>: cegah scroll horizontal di mobile & tablet -->
 <body class="bg-kwtMuted text-kwtTextBody font-sans antialiased overflow-x-hidden selection:bg-kwtAccent selection:text-white">
 
   <!-- ========================================== -->
@@ -84,31 +90,32 @@
       <div class="flex items-center justify-between h-20">
         
         <!-- Brand Logo & Name -->
-        <a href="#" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-kwtWarn rounded-lg p-1 min-w-0">
-          <div class="flex flex-col min-w-0">
-            <span class="font-heading font-extrabold text-base sm:text-lg tracking-wider text-white group-hover:text-kwtWarn transition-colors truncate">
+        <a href="#" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-kwtWarn rounded-lg p-1">
+          <div class="flex flex-col">
+            <span class="font-heading font-extrabold text-lg tracking-wider text-white group-hover:text-kwtWarn transition-colors">
               KWT MEKAR LESTARI
             </span>
-            <span class="text-xs text-emerald-200 font-medium truncate">Padukuhan Kwarasan, Sleman</span>
+            <span class="text-xs text-emerald-200 font-medium">Padukuhan Kwarasan, Sleman</span>
           </div>
         </a>
 
-        <!-- Desktop & Tablet Navigation Links -->
-        <nav class="hidden md:flex items-center gap-6 lg:gap-8">
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8">
           <a href="#sejarah" class="text-sm font-medium text-emerald-100 hover:text-kwtWarn transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-kwtWarn hover:after:w-full after:transition-all">
             Sejarah Perjalanan
           </a>
           <a href="#ekosistem" class="text-sm font-medium text-emerald-100 hover:text-kwtWarn transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-kwtWarn hover:after:w-full after:transition-all">
             Ekosistem Sirkular
           </a>
-          <a href="#reservasi" class="text-sm font-medium text-emerald-100 hover:text-kwtWarn transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-kwtWarn hover:after:w-full after:transition-all">
+           <a href="#reservasi" class="text-sm font-medium text-emerald-100 hover:text-kwtWarn transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-kwtWarn hover:after:w-full after:transition-all">
             Pendaftaran Eduwisata
           </a>
+  
         </nav>
 
         <!-- Mobile Burger Menu Button -->
         <div class="md:hidden flex items-center">
-          <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" class="p-2 rounded-lg text-emerald-100 hover:text-white hover:bg-emerald-800/50 focus:outline-none focus:ring-2 focus:ring-white" aria-label="Buka Menu">
+          <button id="mobile-menu-btn" type="button" class="p-2 rounded-lg text-emerald-100 hover:text-white hover:bg-emerald-800/50 focus:outline-none focus:ring-2 focus:ring-white" aria-label="Buka Menu">
             <i id="burger-icon" class="fa-solid fa-bars text-2xl"></i>
           </button>
         </div>
@@ -116,14 +123,14 @@
     </div>
 
     <!-- Mobile Drawer Menu -->
-    <div id="mobile-menu" class="hidden md:hidden bg-emerald-950 border-t border-emerald-800/60 px-4 pt-3 pb-6 space-y-2.5 transition-all duration-300">
+    <div id="mobile-menu" class="hidden md:hidden bg-emerald-950 border-t border-emerald-800/60 px-4 pt-3 pb-6 space-y-3 transition-all duration-300">
       <a href="#sejarah" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-emerald-100 hover:bg-emerald-900 hover:text-kwtWarn transition-colors">
         Sejarah Perjalanan
       </a>
       <a href="#ekosistem" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-emerald-100 hover:bg-emerald-900 hover:text-kwtWarn transition-colors">
         Ekosistem Sirkular
       </a>
-      <a href="#reservasi" class="mobile-nav-link block px-4 py-3.5 rounded-xl text-base font-bold text-white bg-kwtAccent hover:bg-emerald-600 text-center shadow-md transition-all">
+      <a href="#reservasi" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-semibold bg-kwtAccent hover:bg-kwtDark text-center font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5">
         Pendaftaran Eduwisata
       </a>
     </div>
@@ -132,9 +139,9 @@
   <!-- ========================================== -->
   <!-- BAGIAN B: SECTION 1 - HERO BANNER          -->
   <!-- ========================================== -->
-  <section id="hero" class="relative overflow-hidden pt-10 pb-16 sm:pt-14 sm:pb-20 lg:pt-20 lg:pb-28 bg-gradient-to-b from-stone-100 via-emerald-50/40 to-stone-100">
+  <section id="hero" class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28 bg-gradient-to-b from-stone-100 via-emerald-50/40 to-stone-100">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         
         <!-- Hero Text Content (7 cols on Desktop) -->
         <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
@@ -148,7 +155,7 @@
 
           <!-- Headline Utama -->
           <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-kwtTextDark tracking-tight leading-tight">
-            Bertani, Beternak & Menjaga Alam <span class="bg-gradient-to-r from-kwtDark via-kwtAccent to-emerald-600 bg-clip-text text-transparent font-extrabold inline-block">Harmoni Ekosistem Sirkular</span>
+            Bertani, Beternak & Menjaga Alam <span class="bg-gradient-to-r from-kwtDark via-kwtAccent to-emerald-600 bg-clip-text text-transparent font-extrabold inline-block"> Harmoni Ekosistem Sirkular</span>
           </h1>
 
           <!-- Sub-Headline Paragraph -->
@@ -157,7 +164,7 @@
           </p>
 
           <!-- CTA Action Buttons -->
-          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2 sm:pt-4">
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
             <a href="#reservasi" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-kwtAccent hover:bg-kwtDark text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5">
               <span>Pendaftaran Eduwisata</span>
             </a>
@@ -168,17 +175,17 @@
           </div>
 
           <!-- Mini Key Metrics/Highlights -->
-          <div class="pt-6 sm:pt-8 border-t border-stone-200/80 grid grid-cols-3 gap-2 sm:gap-4 text-center lg:text-left">
+          <div class="pt-8 border-t border-stone-200/80 grid grid-cols-3 gap-4 text-center lg:text-left">
             <div>
-              <p class="text-xl sm:text-2xl font-extrabold text-kwtDark font-heading">1.200 m²</p>
+              <p class="text-2xl font-extrabold text-kwtDark font-heading">1.200 m²</p>
               <p class="text-xs text-stone-500 font-medium">Lahan Integrated Farming</p>
             </div>
             <div>
-              <p class="text-xl sm:text-2xl font-extrabold text-kwtDark font-heading">2018</p>
+              <p class="text-2xl font-extrabold text-kwtDark font-heading">2018</p>
               <p class="text-xs text-stone-500 font-medium">Tahun Berdiri KWT</p>
             </div>
             <div>
-              <p class="text-xl sm:text-2xl font-extrabold text-kwtDark font-heading">4 Zona</p>
+              <p class="text-2xl font-extrabold text-kwtDark font-heading">4 Zona</p>
               <p class="text-xs text-stone-500 font-medium">Edukasi Pertanian</p>
             </div>
           </div>
@@ -187,15 +194,15 @@
 
         <!-- Hero Visual / Image Card (5 cols on Desktop) -->
         <div class="lg:col-span-5 relative">
-          <div class="relative mx-auto max-w-md sm:max-w-lg lg:max-w-none">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
             <!-- Decorative Backing Frame -->
             <div class="absolute -inset-2 bg-gradient-to-r from-kwtAccent to-kwtWarn rounded-3xl blur-md opacity-30"></div>
             
-            <div class="relative bg-white p-2.5 sm:p-3 rounded-2xl shadow-2xl border border-stone-100 overflow-hidden">
+            <div class="relative bg-white p-3 rounded-2xl shadow-2xl border border-stone-100 overflow-hidden">
               <img 
                 src="images/foto_1.jpeg" 
                 alt="Foto Lanskap KWT Mekar Lestari Kwarasan" 
-                class="w-full h-64 sm:h-80 lg:h-96 object-cover rounded-xl shadow-inner"
+                class="w-full h-80 sm:h-96 object-cover rounded-xl shadow-inner"
                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1595974482597-4b8da8879bc5?auto=format&fit=crop&w=1200&q=80';"
               />
             </div>
@@ -209,39 +216,40 @@
   <!-- ========================================== -->
   <!-- BAGIAN C: SECTION 2 - DIGITAL STORYTELLING -->
   <!-- ========================================== -->
-  <section id="sejarah" class="py-16 sm:py-20 bg-white relative">
+  <section id="sejarah" class="py-20 bg-white relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Header -->
-      <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+      <div class="text-center max-w-3xl mx-auto mb-16">
         <span class="text-kwtAccent font-bold text-sm uppercase tracking-widest block mb-2">Sejarah Perjalanan</span>
-        <h2 class="font-heading text-2xl sm:text-3xl lg:text-4xl font-extrabold text-kwtTextDark">
+        <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-kwtTextDark">
           Dari Pekarangan Rumah Menjadi Lumbung Pangan & Edukasi
         </h2>
         <div class="w-20 h-1 bg-kwtWarn mx-auto my-4 rounded-full"></div>
-        <p class="text-kwtTextBody text-sm sm:text-base lg:text-lg leading-relaxed">
+        <p class="text-kwtTextBody text-center sm:text-lg">
           Setiap perubahan besar selalu bermula dari niat baik untuk saling menguatkan. Berbekal semangat gotong royong, 
           gerakan kecil yang kami rawat sejak awal kini bertumbuh menjadi ruang pemberdayaan perempuan sekaligus pusat pembelajaran pertanian terpadu.
         </p>
       </div>
 
       <!-- Vertical Interactive Timeline Container -->
-      <div class="relative wrap overflow-hidden py-2 sm:p-6 h-full">
-        <!-- Central Timeline Vertical Line (Tampil di tablet/desktop md ke atas, serta garis kiri di mobile) -->
-        <div class="absolute border-opacity-20 border-kwtDark h-full border-l-2 left-5 md:left-1/2 transform md:-translate-x-1/2 rounded-full"></div>
+      <div class="relative wrap overflow-hidden p-2 sm:p-6 h-full">
+        <!-- Central Timeline Vertical Line -->
+        <div class="border-2-2 absolute border-opacity-20 border-kwtDark h-full border left-4 md:left-1/2 transform md:-translate-x-1/2 rounded-full"></div>
        
         <!-- TIMELINE ITEM 1 (2018) -->
-        <div class="mb-10 sm:mb-12 flex items-start md:items-center justify-between w-full flex-row md:flex-row gap-4 md:gap-0">
-          <div class="hidden md:block md:w-5/12"></div>
+        <div class="mb-12 flex justify-between items-center w-full right-timeline flex-col md:flex-row">
+          <div class="order-1 md:w-5/12"></div>
           
           <!-- Node Center Badge -->
-          <div class="z-20 flex items-center justify-center bg-kwtDark shadow-xl w-10 h-10 rounded-full border-4 border-white shrink-0">
-            <i class="fa-solid fa-leaf text-kwtWarn text-xs"></i>
+          <div class="z-20 flex items-center order-1 bg-kwtDark shadow-xl w-10 h-10 rounded-full border-4 border-white self-start md:self-center ml-1.5 md:ml-0">
+            <i class="fa-solid fa-leaf text-kwtWarn text-xs mx-auto"></i>
           </div>
           
           <!-- Card Content -->
-          <div class="bg-kwtMuted rounded-2xl shadow-md border border-stone-200/80 p-5 sm:p-6 flex-1 md:flex-none md:w-5/12 min-w-0 hover:shadow-xl transition-shadow duration-300">
-            <div class="mb-4 h-48 sm:h-56 rounded-xl overflow-hidden bg-stone-200">
+          <div class="order-1 bg-kwtMuted rounded-2xl shadow-md border border-stone-200/80 p-6 md:w-5/12 ml-10 md:ml-0 w-[calc(100%-3rem)] hover:shadow-xl transition-shadow duration-300">
+            <!-- Wadah luar memakai overflow-hidden agar scrollbar hijau hilang -->
+            <div class="mb-4 h-56 rounded-xl overflow-hidden bg-stone-200">
               <div id="timelineSlider2018" class="flex h-full overflow-x-hidden scroll-smooth">
                 <img 
                   src="images/foto_9.jpeg" 
@@ -263,7 +271,7 @@
                 9 September 2018
               </span>
             </div>
-            <h3 class="font-heading font-bold text-lg sm:text-xl text-kwtTextDark mb-2">Awal Langkah KWT Mekar Lestari</h3>
+            <h3 class="font-heading font-bold text-xl text-kwtTextDark mb-2">Awal Langkah KWT Mekar Lestari</h3>
             <p class="text-stone-600 text-sm leading-relaxed">
               Berawal dari pertemuan warga Padukuhan Kwarasan, Nogotirto, muncul tekad bersama untuk menjadikan pekarangan rumah sebagai lumbung kedua pemenuhan gizi keluarga. 
               Pada 9 September 2018, kami resmi melembagakan gerakan ini di bawah kepemimpinan Ibu Riyanti dengan nama Kelompok Wanita Tani (KWT) Mekar Lestari.
@@ -274,18 +282,19 @@
           </div>
         </div>
 
-        <!-- TIMELINE ITEM 2 (2022) -->
-        <div class="mb-10 sm:mb-12 flex items-start md:items-center justify-between w-full flex-row md:flex-row-reverse gap-4 md:gap-0">
-          <div class="hidden md:block md:w-5/12"></div>
+       <!-- TIMELINE ITEM 2 (2022) -->
+        <div class="mb-12 flex justify-between items-center w-full left-timeline flex-col md:flex-row-reverse">
+          <div class="order-1 md:w-5/12"></div>
           
           <!-- Node Center Badge -->
-          <div class="z-20 flex items-center justify-center bg-kwtWarn shadow-xl w-10 h-10 rounded-full border-4 border-white shrink-0">
-            <i class="fa-solid fa-trophy text-stone-900 text-xs"></i>
+          <div class="z-20 flex items-center order-1 bg-kwtWarn shadow-xl w-10 h-10 rounded-full border-4 border-white self-start md:self-center ml-1.5 md:ml-0">
+            <i class="fa-solid fa-trophy text-stone-900 text-xs mx-auto"></i>
           </div>
           
           <!-- Card Content -->
-          <div class="bg-kwtMuted rounded-2xl shadow-md border border-stone-200/80 p-5 sm:p-6 flex-1 md:flex-none md:w-5/12 min-w-0 hover:shadow-xl transition-shadow duration-300">
-            <div class="mb-4 h-48 sm:h-56 rounded-xl overflow-hidden bg-stone-200">
+          <div class="order-1 bg-kwtMuted rounded-2xl shadow-md border border-stone-200/80 p-6 md:w-5/12 ml-10 md:ml-0 w-[calc(100%-3rem)] hover:shadow-xl transition-shadow duration-300">
+            <!-- Wadah luar memakai overflow-hidden agar scrollbar hijau hilang -->
+            <div class="mb-4 h-56 rounded-xl overflow-hidden bg-stone-200">
               <div id="timelineSlider2022" class="flex h-full overflow-x-hidden scroll-smooth">
                 <img 
                   src="images/foto_3.jpeg" 
@@ -306,7 +315,7 @@
                 Tahun 2022
               </span>
             </div>
-            <h3 class="font-heading font-bold text-lg sm:text-xl text-kwtTextDark mb-2">Juara 2 Lomba Tanam Cabai Bupati Cup</h3>
+            <h3 class="font-heading font-bold text-xl text-kwtTextDark mb-2">Juara 2 Lomba Tanam Cabai Bupati Cup</h3>
             <p class="text-stone-600 text-sm leading-relaxed">
               Sejalan dengan tekad kami untuk menjadi kelompok yang mandiri, kreatif, dan inovatif, kami terus mengasah keterampilan budidaya melalui pendampingan intensif dari Dinas Pertanian Kabupaten Sleman.
             </p>
@@ -316,18 +325,19 @@
           </div>
         </div>
 
-        <!-- TIMELINE ITEM 3 (Fase Kebangkitan - 2023) -->
-        <div class="mb-10 sm:mb-12 flex items-start md:items-center justify-between w-full flex-row md:flex-row gap-4 md:gap-0">
-          <div class="hidden md:block md:w-5/12"></div>
+        <!-- TIMELINE ITEM 3 (Fase Kebangkitan) -->
+        <div class="mb-4 flex justify-between items-center w-full right-timeline flex-col md:flex-row">
+          <div class="order-1 md:w-5/12"></div>
           
           <!-- Node Center Badge -->
-          <div class="z-20 flex items-center justify-center bg-kwtAccent shadow-xl w-10 h-10 rounded-full border-4 border-white shrink-0">
-            <i class="fa-solid fa-seedling text-white text-xs"></i>
+          <div class="z-20 flex items-center order-1 bg-kwtAccent shadow-xl w-10 h-10 rounded-full border-4 border-white self-start md:self-center ml-1.5 md:ml-0">
+            <i class="fa-solid fa-seedling text-white text-xs mx-auto"></i>
           </div>
           
           <!-- Card Content -->
-          <div class="bg-kwtMuted rounded-2xl shadow-md border border-stone-200/80 p-5 sm:p-6 flex-1 md:flex-none md:w-5/12 min-w-0 hover:shadow-xl transition-shadow duration-300">
-            <div class="mb-4 h-48 sm:h-56 rounded-xl overflow-hidden bg-stone-200">
+          <div class="order-1 bg-kwtMuted rounded-2xl shadow-md border border-stone-200/80 p-6 md:w-5/12 ml-10 md:ml-0 w-[calc(100%-3rem)] hover:shadow-xl transition-shadow duration-300">
+            <!-- Wadah luar memakai overflow-hidden agar scrollbar hijau hilang -->
+            <div class="mb-4 h-56 rounded-xl overflow-hidden bg-stone-200">
               <div id="timelineSliderKebangkitan" class="flex h-full overflow-x-hidden scroll-smooth">
                 <img 
                   src="images/foto_11.jpeg" 
@@ -354,7 +364,7 @@
                 Tahun 2023
               </span>
             </div>
-            <h3 class="font-heading font-bold text-lg sm:text-xl text-kwtTextDark mb-2">"Babat Alas" Ulang di Lahan TKD</h3>
+            <h3 class="font-heading font-bold text-xl text-kwtTextDark mb-2">"Babat Alas" Ulang di Lahan TKD</h3>
             <p class="text-stone-600 text-sm leading-relaxed">
               Memasuki pertengahan tahun 2023, kami memberanikan diri melangkah ke babak baru dengan menata lahan Tanah Kas Desa (TKD) seluas 1.200 m² di samping Balai RW 09 Kwarasan. 
               Perjuangan "babat alas" ulang ini dapat terwujud berkat fasilitasi Pemerintah Kalurahan Nogotirto serta dukungan pendampingan dari Dinas Pertanian dan BAZNAS Sleman.
@@ -365,18 +375,19 @@
           </div>
         </div>
 
-        <!-- TIMELINE ITEM 4 (Eduwisata Anak - 2026) -->
-        <div class="mb-4 flex items-start md:items-center justify-between w-full flex-row md:flex-row-reverse gap-4 md:gap-0">
-          <div class="hidden md:block md:w-5/12"></div>
+        <!-- TIMELINE ITEM 4 (Eduwisata Anak) -->
+        <div class="mb-12 flex justify-between items-center w-full left-timeline flex-col md:flex-row-reverse">
+          <div class="order-1 md:w-5/12"></div>
           
           <!-- Node Center Badge -->
-          <div class="z-20 flex items-center justify-center bg-kwtDark shadow-xl w-10 h-10 rounded-full border-4 border-white shrink-0">
-            <i class="fa-solid fa-children text-kwtWarn text-xs"></i>
+          <div class="z-20 flex items-center order-1 bg-kwtDark shadow-xl w-10 h-10 rounded-full border-4 border-white self-start md:self-center ml-1.5 md:ml-0">
+            <i class="fa-solid fa-children text-kwtWarn text-xs mx-auto"></i>
           </div>
           
           <!-- Card Content -->
-          <div class="bg-kwtMuted rounded-2xl shadow-md border border-stone-200/80 p-5 sm:p-6 flex-1 md:flex-none md:w-5/12 min-w-0 hover:shadow-xl transition-shadow duration-300">
-            <div class="mb-4 h-48 sm:h-56 rounded-xl overflow-hidden bg-stone-200">
+          <div class="order-1 bg-kwtMuted rounded-2xl shadow-md border border-stone-200/80 p-6 md:w-5/12 ml-10 md:ml-0 w-[calc(100%-3rem)] hover:shadow-xl transition-shadow duration-300">
+            <!-- Wadah luar memakai overflow-hidden agar scrollbar hijau hilang -->
+            <div class="mb-4 h-56 rounded-xl overflow-hidden bg-stone-200">
               <div id="timelineSliderEduwisata" class="flex h-full overflow-x-hidden scroll-smooth">
                 <img 
                   src="images/foto_13.jpeg" 
@@ -404,7 +415,7 @@
                 Tahun 2026
               </span>
             </div>
-            <h3 class="font-heading font-bold text-lg sm:text-xl text-kwtTextDark mb-2">Membuka Ruang Eduwisata Ramah Anak</h3>
+            <h3 class="font-heading font-bold text-xl text-kwtTextDark mb-2">Membuka Ruang Eduwisata Ramah Anak</h3>
             <p class="text-stone-600 text-sm leading-relaxed">
               Kebun yang kami rawat sehari-hari rupanya menarik perhatian banyak TK dan SD di sekitar Gamping untuk mengajak siswanya belajar langsung di alam. 
               Menyambut antusiasme tersebut, pada tahun 2026 bersama tim pendamping menyusun kurikulum eduwisata yang disesuaikan dengan jenjang usia anak.
@@ -424,27 +435,27 @@
   <!-- ========================================== -->
   <!-- BAGIAN D: SECTION 3 - KATALOG ZONA EKOSISTEM-->
   <!-- ========================================== -->
-  <section id="ekosistem" class="py-16 sm:py-20 bg-kwtMuted relative">
+  <section id="ekosistem" class="py-20 bg-kwtMuted relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Header -->
-      <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+      <div class="text-center max-w-3xl mx-auto mb-16">
         <span class="text-kwtAccent font-bold text-sm uppercase tracking-widest block mb-2">Ekosistem Sirkular</span>
-        <h2 class="font-heading text-2xl sm:text-3xl lg:text-4xl font-extrabold text-kwtTextDark">
+        <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-kwtTextDark">
           Alam yang Saling Menghidupi
         </h2>
         <div class="w-20 h-1 bg-kwtWarn mx-auto my-4 rounded-full"></div>
-        <p class="text-kwtTextBody text-sm sm:text-base lg:text-lg leading-relaxed">
+        <p class="text-kwtTextBody text-base sm:text-lg">
           Di lahan seluas 1.200 m² ini, kami merawat setiap sudut kebun dan ternak agar saling terhubung dalam satu siklus alami yang ramah lingkungan.
         </p>
       </div>
 
-      <!-- 1 Col (Mobile) -> 2 Col (Tablet) -> 4 Col (Desktop) -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+      <!-- 4-Column Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
         
         <!-- CARD 1: HORTIKULTURA -->
         <div class="bg-white rounded-2xl shadow-md border border-stone-200/70 overflow-hidden flex flex-col group hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
-          <div class="relative h-48 sm:h-52 lg:h-56 overflow-hidden bg-stone-200">
+          <div class="relative h-56 overflow-hidden bg-stone-200">
             <img 
               src="images/foto_5.jpeg" 
               alt="Zona Kebun Hortikultura" 
@@ -463,13 +474,13 @@
             </div>
             <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between text-xs text-emerald-700 font-semibold">
               <span><i class="fa-solid fa-leaf mr-1"></i> Pangan Pilihan</span>
-            </div>
+          </div>
           </div>
         </div>
 
         <!-- CARD 2: AYAM PETELUR -->
         <div class="bg-white rounded-2xl shadow-md border border-stone-200/70 overflow-hidden flex flex-col group hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
-          <div class="relative h-48 sm:h-52 lg:h-56 overflow-hidden bg-stone-200">
+          <div class="relative h-56 overflow-hidden bg-stone-200">
             <img 
               src="images/foto_6.jpeg" 
               alt="Zona Ayam Petelur" 
@@ -494,7 +505,7 @@
 
         <!-- CARD 3: KANDANG KAMBING TERPADU -->
         <div class="bg-white rounded-2xl shadow-md border border-stone-200/70 overflow-hidden flex flex-col group hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
-          <div class="relative h-48 sm:h-52 lg:h-56 overflow-hidden bg-stone-200">
+          <div class="relative h-56 overflow-hidden bg-stone-200">
             <img 
               src="images/foto_7.jpeg" 
               alt="Kandang Kambing Terpadu" 
@@ -519,7 +530,7 @@
 
         <!-- CARD 4: BUDIDAYA LELE -->
         <div class="bg-white rounded-2xl shadow-md border border-stone-200/70 overflow-hidden flex flex-col group hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
-          <div class="relative h-48 sm:h-52 lg:h-56 overflow-hidden bg-stone-200">
+          <div class="relative h-56 overflow-hidden bg-stone-200">
             <img 
               src="images/foto_8.jpeg" 
               alt="Kolam Budidaya Lele" 
@@ -547,29 +558,49 @@
     </div>
   </section>
 
+  <script>
+    function mulaiAutoGeser(idSlider, jedaMs = 3500) {
+      const el = document.getElementById(idSlider);
+      if (!el) return;
+
+      setInterval(() => {
+        const batasMaks = el.scrollWidth - el.clientWidth - 2;
+          if (el.scrollLeft >= batasMaks) {
+            el.scrollTo({ left: 0, behavior: "smooth" });
+          } else {
+            el.scrollBy({ left: el.clientWidth, behavior: "smooth" });
+          }
+        }, jedaMs);
+      }
+
+    mulaiAutoGeser("timelineSlider2018", 5000);
+    mulaiAutoGeser("timelineSlider2022", 5000);
+    mulaiAutoGeser("timelineSliderKebangkitan", 5000);
+    mulaiAutoGeser("timelineSliderEduwisata", 5000);
+  </script>
 
   <!-- ========================================== -->
   <!-- BAGIAN E: FORM RESERVASI & CALENDAR SECTION -->
   <!-- ========================================== -->
-  <section id="reservasi" class="py-16 sm:py-20 bg-white relative">
+  <section id="reservasi" class="py-20 bg-white relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Header -->
-      <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+      <div class="text-center max-w-3xl mx-auto mb-16">
         <span class="text-kwtAccent font-bold text-sm uppercase tracking-widest block mb-2">Pendaftaran Eduwisata</span>
-        <h2 class="font-heading text-2xl sm:text-3xl lg:text-4xl font-extrabold text-kwtTextDark">
+        <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-kwtTextDark">
           Mari Belajar & Bertumbuh Bersama Alam di KWT Mekar Lestari
         </h2>
         <div class="w-20 h-1 bg-kwtWarn mx-auto my-4 rounded-full"></div>
-        <p class="text-kwtTextBody text-sm sm:text-base lg:text-lg leading-relaxed">
+        <p class="text-kwtTextBody text-center sm:text-lg">
           Tentukan hari pilihan Anda melalui kalender, lalu isi formulir di bawah ini untuk mengonfirmasi ketersediaan jadwal dengan pengurus.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         
-        <!-- LEFT COLUMN: Google Calendar Frame (5 Cols on Desktop) -->
-        <div class="lg:col-span-5 bg-kwtMuted p-5 sm:p-6 rounded-3xl border border-stone-200/80 shadow-md">
+        <!-- LEFT COLUMN: Google Calendar Simulation Frame (5 Cols) -->
+        <div class="lg:col-span-5 bg-kwtMuted p-6 rounded-3xl border border-stone-200/80 shadow-md">
           <div class="flex items-center justify-between mb-4">
             <h3 class="font-heading font-bold text-lg text-kwtDark flex items-center gap-2">
               <i class="fa-regular fa-calendar-days text-kwtWarn"></i>
@@ -582,22 +613,26 @@
           
           <!-- Calendar Frame Wrapper -->
           <div class="w-full bg-white rounded-xl shadow-inner overflow-hidden border border-stone-200">
+            <!-- Simulated Embedded Google Calendar IFRAME -->
             <iframe 
               src="https://calendar.google.com/calendar/embed?src=be51937166901d88dc232e093de692159e782946387a2453e1ab9d351918b6ff%40group.calendar.google.com&src=id.indonesian%23holiday%40group.v.calendar.google.com&ctz=Asia%2FJakarta"
               style="border: 0;" 
-              loading="lazy"
+              width="100%" 
+              height="350" 
+              frameborder="0" 
+              scrolling="no" 
               title="Kalender Reservasi Eduwisata KWT Mekar Lestari"
-              class="w-full h-72 sm:h-80 md:h-[350px] rounded-xl block">
+              class="w-full rounded-xl">
             </iframe>
           </div>
 
           <!-- Quick Info Cards -->
-          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3">
+          <div class="mt-6 space-y-3">
             <div class="flex items-start gap-3 p-3 bg-white rounded-xl border border-stone-200 text-xs">
               <i class="fa-solid fa-clock text-kwtAccent text-base mt-0.5"></i>
               <div>
                 <p class="font-bold text-stone-800">Jam Operasional Eduwisata</p>
-                <p class="text-stone-600">08.00 - 14.00 WIB (Dengan Konfirmasi)</p>
+                <p class="text-stone-600"> 08.00 - 14.00 WIB (Dengan Konfirmasi)</p>
               </div>
             </div>
             <div class="flex items-start gap-3 p-3 bg-white rounded-xl border border-stone-200 text-xs">
@@ -610,10 +645,10 @@
           </div>
         </div>
 
-        <!-- RIGHT COLUMN: Booking Form with Instant Validation (7 Cols on Desktop) -->
-        <div class="lg:col-span-7 bg-white p-5 sm:p-8 rounded-3xl border border-stone-200/80 shadow-xl">
+        <!-- RIGHT COLUMN: Booking Form with Instant Validation (7 Cols) -->
+        <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-3xl border border-stone-200/80 shadow-xl">
           <div class="mb-6">
-            <h3 class="font-heading font-bold text-xl sm:text-2xl text-kwtTextDark mb-1">
+            <h3 class="font-heading font-bold text-2xl text-kwtTextDark mb-1">
               Formulir Permohonan Kunjungan
             </h3>
             <p class="text-sm text-stone-500">
@@ -651,7 +686,7 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
               
               <!-- Input 2: Tanggal Kunjungan -->
-              <div class="min-w-0">
+              <div class="min-w-0"> <!-- 1. Tambahkan min-w-0 agar grid item tidak meluber -->
                 <label for="tanggal_kunjungan" class="block text-sm font-bold text-stone-700 mb-2">
                   Rencana Tanggal Kunjungan <span class="text-red-500">*</span>
                 </label>
@@ -659,6 +694,7 @@
                   <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-stone-400">
                     <i class="fa-solid fa-calendar-day"></i>
                   </div>
+                  <!-- 2. Tambahkan min-w-0, max-w-full, block, dan appearance-none -->
                   <input 
                     type="date" 
                     id="tanggal_kunjungan" 
@@ -667,15 +703,14 @@
                     required
                   />
                 </div>
-                <p id="err-tanggal" class="hidden text-xs text-red-500 mt-1 font-medium">Rencana tanggal kunjungan wajib diisi.</p>
               </div>
 
               <!-- Input 3: Jumlah Rombongan -->
-              <div class="min-w-0">
+              <div>
                 <label for="jumlah_tamu" class="block text-sm font-bold text-stone-700 mb-2">
                   Jumlah Estimasi Rombongan <span class="text-red-500">*</span>
                 </label>
-                <div class="relative w-full">
+                <div class="relative">
                   <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-stone-400">
                     <i class="fa-solid fa-users"></i>
                   </div>
@@ -685,7 +720,7 @@
                     name="jumlah_tamu"
                     min="1"
                     placeholder="Contoh: 25" 
-                    class="block w-full min-w-0 pl-10 pr-4 py-3 rounded-xl border border-stone-300 focus:outline-none focus:ring-2 focus:ring-kwtAccent focus:border-transparent text-stone-800 placeholder-stone-400 text-sm transition-all bg-stone-50/50"
+                    class="w-full pl-10 pr-4 py-3 rounded-xl border border-stone-300 focus:outline-none focus:ring-2 focus:ring-kwtAccent focus:border-transparent text-stone-800 placeholder-stone-400 text-sm transition-all bg-stone-50/50"
                     required
                   />
                 </div>
@@ -700,7 +735,7 @@
               class="w-full bg-kwtAccent hover:bg-kwtDark text-white font-bold py-4 px-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-3 transform hover:-translate-y-0.5 active:translate-y-0"
             >
               <i class="fa-brands fa-whatsapp text-2xl text-emerald-300"></i>
-              <span class="text-sm sm:text-base">Kirim Permohonan via WhatsApp</span>
+              <span class="text-base">Kirim Permohonan via WhatsApp</span>
             </button>
 
             <p class="text-xs text-stone-400 text-center">
@@ -720,19 +755,19 @@
   <!-- ========================================== -->
   <!-- BAGIAN F: FOOTER                           -->
   <!-- ========================================== -->
-  <footer class="bg-kwtDark text-white pt-14 sm:pt-16 pb-12 border-t border-emerald-900">
+  <footer class="bg-kwtDark text-white pt-16 pb-12 border-t border-emerald-900">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-emerald-800/80">
         
         <!-- Brand Info (5 Cols) -->
-        <div class="md:col-span-2 lg:col-span-5 space-y-4">
+        <div class="lg:col-span-5 space-y-4">
           <div class="flex items-center gap-3">
             <span class="font-heading font-extrabold text-xl tracking-wider text-white">
               KWT MEKAR LESTARI
             </span>
           </div>
-          <p class="text-emerald-100/80 text-sm leading-relaxed max-w-md">
-            Kawasan Lumbung Mataraman dan Eduwisata Pertanian Terpadu berbasis pemberdayaan perempuan untuk mendukung ketahanan pangan dan edukasi lingkungan anak.
+          <p class="text-emerald-100/80 text-sm leading-relaxed max-w-sm">
+           Kawasan Lumbung Mataraman dan Eduwisata Pertanian Terpadu berbasis pemberdayaan perempuan untuk mendukung ketahanan pangan dan edukasi lingkungan anak.
           </p>
           <div class="flex items-center gap-4 text-emerald-200 pt-2">
             <a href="https://www.facebook.com/61591661360698/" class="w-9 h-9 rounded-full bg-emerald-900/80 flex items-center justify-center hover:bg-kwtWarn hover:text-stone-900 transition-colors" aria-label="Facebook">
@@ -763,15 +798,15 @@
           <h4 class="font-heading font-bold text-white uppercase tracking-wider">Lokasi & Kontak</h4>
           <div class="space-y-3 text-sm text-emerald-100/80">
             <p class="flex items-start gap-3">
-              <i class="fa-solid fa-location-dot text-base mt-1 shrink-0"></i>
+              <i class="fa-solid fa-location-dot text-base mt-1"></i>
               <span>RW 09, Padukuhan Kwarasan, Kalurahan Nogotirto, Kapanewon Gamping, Kabupaten Sleman, D.I. Yogyakarta</span>
             </p>
             <p class="flex items-center gap-3">
-              <i class="fa-solid fa-user-check text-base shrink-0"></i>
+              <i class="fa-solid fa-user-check text-base"></i>
               <span>Ibu Riyanti</span>
             </p>
             <p class="flex items-center gap-3">
-              <i class="fa-brands fa-whatsapp text-base shrink-0"></i>
+              <i class="fa-brands fa-whatsapp text-base"></i>
               <span>+62 856-4085-2101</span>
             </p>
           </div>
@@ -780,8 +815,8 @@
       </div>
 
       <!-- Bottom Copyright Bar -->
-      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-emerald-300/70 gap-4 text-center sm:text-left">
-        <p>© 2026 KWT Mekar Lestari Kwarasan. Hak Cipta Dilindungi Undang-Undang.</p>
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-emerald-300/70 gap-4">
+        <p>&copy; 2026 KWT Mekar Lestari Kwarasan. Hak Cipta Dilindungi Undang-Undang.</p>
         <p class="flex items-center gap-1">
           <span>Dikembangkan bersama DAFILA UNJAYA</span>
         </p>
@@ -796,30 +831,7 @@
   <script>
     document.addEventListener('DOMContentLoaded', function() {
       
-      // 1. TIMELINE AUTO SLIDER (Responsif saat resize/rotate)
-      function mulaiAutoGeser(idSlider, jedaMs = 5000) {
-        const el = document.getElementById(idSlider);
-        if (!el) return;
-
-        let indexAktif = 0;
-        const totalSlide = el.children.length;
-        if (totalSlide <= 1) return;
-
-        setInterval(() => {
-          indexAktif = (indexAktif + 1) % totalSlide;
-          el.scrollTo({
-            left: el.clientWidth * indexAktif,
-            behavior: "smooth"
-          });
-        }, jedaMs);
-      }
-
-      mulaiAutoGeser("timelineSlider2018", 5000);
-      mulaiAutoGeser("timelineSlider2022", 5000);
-      mulaiAutoGeser("timelineSliderKebangkitan", 5000);
-      mulaiAutoGeser("timelineSliderEduwisata", 5000);
-
-      // 2. MOBILE DRAWER INTERACTION
+      // 1. MOBILE DRAWER INTERACTION
       const mobileBtn = document.getElementById('mobile-menu-btn');
       const mobileMenu = document.getElementById('mobile-menu');
       const burgerIcon = document.getElementById('burger-icon');
@@ -830,35 +842,33 @@
           const isHidden = mobileMenu.classList.contains('hidden');
           if (isHidden) {
             mobileMenu.classList.remove('hidden');
-            mobileBtn.setAttribute('aria-expanded', 'true');
             burgerIcon.classList.remove('fa-bars');
             burgerIcon.classList.add('fa-xmark');
           } else {
             mobileMenu.classList.add('hidden');
-            mobileBtn.setAttribute('aria-expanded', 'false');
             burgerIcon.classList.remove('fa-xmark');
             burgerIcon.classList.add('fa-bars');
           }
         });
 
+        // Close mobile drawer when link clicked
         mobileNavLinks.forEach(link => {
           link.addEventListener('click', function() {
             mobileMenu.classList.add('hidden');
-            mobileBtn.setAttribute('aria-expanded', 'false');
             burgerIcon.classList.remove('fa-xmark');
             burgerIcon.classList.add('fa-bars');
           });
         });
       }
 
-      // 3. SET MINIMUM DATE FOR RESERVATION INPUT TO TODAY
+      // 2. SET MINIMUM DATE FOR RESERVATION INPUT TO TODAY
       const dateInput = document.getElementById('tanggal_kunjungan');
       if (dateInput) {
         const today = new Date().toISOString().split('T')[0];
         dateInput.setAttribute('min', today);
       }
 
-      // 4. FORM RESERVASI & WHATSAPP REDIRECTION ENGINE
+      // 3. FORM RESERVASI & WHATSAPP REDIRECTION ENGINE
       const bookingForm = document.getElementById('booking-form');
       const inputNama = document.getElementById('nama_instansi');
       const inputTanggal = document.getElementById('tanggal_kunjungan');
@@ -869,11 +879,13 @@
       const errTamu = document.getElementById('err-tamu');
       const formAlert = document.getElementById('form-alert');
 
-      const TARGET_PHONE = "6285640852101";
+      // WhatsApp Engine Endpoint Config
+      const TARGET_PHONE = "6285640852101"; // Nomor WA Ibu Riyanti
 
       bookingForm.addEventListener('submit', function(event) {
         event.preventDefault();
 
+        // Reset state & error message displays
         let isValid = true;
         errNama.classList.add('hidden');
         errTanggal.classList.add('hidden');
@@ -881,20 +893,24 @@
         formAlert.classList.add('hidden');
         formAlert.className = 'hidden mb-6 p-4 rounded-xl text-sm font-medium transition-all';
 
+        // Read & Trim inputs
         const namaValue = inputNama.value.trim();
         const tanggalValue = inputTanggal.value;
         const tamuValue = parseInt(inputTamu.value, 10);
 
+        // Validation Rule 1: Nama Instansi NOT_EMPTY
         if (!namaValue) {
           errNama.classList.remove('hidden');
           isValid = false;
         }
 
+        // Validation Rule 2: Tanggal NOT_EMPTY & MUST_BE_FUTURE_DATE
         if (!tanggalValue) {
           errTanggal.innerText = 'Rencana tanggal kunjungan wajib diisi.';
           errTanggal.classList.remove('hidden');
           isValid = false;
         } else {
+          // Verify selected date isn't in past
           const selectedDate = new Date(tanggalValue + 'T00:00:00');
           const todayDate = new Date();
           todayDate.setHours(0, 0, 0, 0);
@@ -906,38 +922,47 @@
           }
         }
 
+        // Validation Rule 3: Jumlah Tamu NOT_EMPTY & VALUE > 0
         if (!tamuValue || isNaN(tamuValue) || tamuValue <= 0) {
           errTamu.classList.remove('hidden');
           isValid = false;
         }
 
         if (!isValid) {
+          // Display validation error banner
           formAlert.innerText = 'Mohon lengkapi formulir dengan data yang valid sebelum melanjutkan.';
           formAlert.classList.remove('hidden');
           formAlert.classList.add('bg-red-100', 'text-red-800', 'border', 'border-red-200');
           return;
         }
 
+        // Date Parsing Logic Data (Locale "id-ID")
+        // Date Options Array: { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' }
         const dateObj = new Date(tanggalValue + 'T00:00:00');
         const dateOptions = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
         const tanggalKunjunganTerformat = dateObj.toLocaleDateString('id-ID', dateOptions);
 
+        // Concatenate string template
         const rawMessage = `Halo Ibu Riyanti / Pengurus KWT Mekar Lestari, perkenalkan kami dari *${namaValue}*.\n\n` +
           `Kami berencana mengajukan permohonan kunjungan eduwisata pada:\n` +
           `- Hari/Tanggal: *${tanggalKunjunganTerformat}*\n` +
           `- Estimasi Rombongan: *${tamuValue} Orang*\n\n` +
           `Mohon informasi ketersediaan tempat serta konfirmasi lebih lanjut. Terima kasih banyak.`;
 
+        // URL Encode & Build Endpoint Target
         const encodedMessage = encodeURIComponent(rawMessage);
         const whatsappURL = `https://wa.me/${TARGET_PHONE}?text=${encodedMessage}`;
 
+        // Feedback Banner Success
         formAlert.innerText = 'Menghubungkan ke WhatsApp Ibu Riyanti...';
         formAlert.classList.remove('hidden');
         formAlert.classList.add('bg-emerald-100', 'text-emerald-900', 'border', 'border-emerald-300');
 
+        // Redirect to WhatsApp endpoint in new tab
         setTimeout(function() {
           window.open(whatsappURL, '_blank');
         }, 600);
+
       });
 
     });

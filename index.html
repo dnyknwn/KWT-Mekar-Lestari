@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- SEO Meta Tags -->
+  <!-- SEO Meta Tags -->
   <meta name="description" content="Website resmi KWT Mekar Lestari Padukuhan Kwarasan, Nogotirto, Gamping, Sleman. Kawasan Lumbung Mataraman dan Eduwisata Pertanian & Peternakan Terpadu berbasis pemberdayaan perempuan.">
   <meta name="keywords" content="KWT Mekar Lestari, KWT Mekar Lestari Kwarasan, Eduwisata Pertanian Sleman, Lumbung Mataraman Nogotirto, Outing Class Anak Gamping Sleman, Pertanian Terpadu Yogyakarta">
   <meta name="author" content="KWT Mekar Lestari Kwarasan">
@@ -78,8 +78,235 @@
       background: linear-gradient(to top, rgba(6, 78, 59, 0.85) 0%, rgba(6, 78, 59, 0) 100%);
     }
   </style>
+
+  <!-- Style Khusus Section Sejarah (Editorial Timeline) -->
+  <style>
+    #sejarah .sejarah-timeline {
+      position: relative;
+    }
+
+    #sejarah .sejarah-timeline::before {
+      content: "";
+      position: absolute;
+      left: 22px;
+      top: 15px;
+      bottom: 25px;
+      width: 2px;
+      background: #91aa7b;
+    }
+
+    #sejarah .sejarah-item {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.05fr 1.35fr;
+      gap: 36px;
+      align-items: start;
+      padding: 30px 0 45px 75px;
+      border-bottom: 1px solid #e7ebdf;
+    }
+
+    #sejarah .sejarah-item:last-child {
+      border-bottom: none;
+    }
+
+    #sejarah .sejarah-item::before {
+      content: "";
+      position: absolute;
+      left: 13px;
+      top: 35px;
+      width: 18px;
+      height: 18px;
+      background: #648b47;
+      border: 4px solid #ffffff;
+      outline: 1px solid #648b47;
+      border-radius: 50%;
+      z-index: 2;
+    }
+
+    #sejarah .sejarah-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #4d7034;
+      background: #eef5e8;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    #sejarah .sejarah-year {
+      color: #254c39;
+      font-size: 38px;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    #sejarah .sejarah-content h3 {
+      font-size: 21px;
+      color: #244b38;
+      line-height: 1.35;
+      margin-bottom: 12px;
+      font-weight: 700;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    #sejarah .sejarah-content p {
+      color: #59665f;
+      font-size: 15px;
+      line-height: 1.7;
+      margin-bottom: 13px;
+    }
+
+    #sejarah .sejarah-content p:last-child {
+      margin-bottom: 0;
+    }
+
+    #sejarah .sejarah-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      align-content: start;
+    }
+
+    #sejarah .sejarah-gallery img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+      background: #eef1ec;
+    }
+
+    #sejarah .sejarah-gallery .main-image {
+      grid-column: span 2;
+      height: 245px;
+    }
+
+    #sejarah .sejarah-gallery.three-grid img:first-child {
+      grid-column: span 2;
+      height: 235px;
+    }
+
+    #sejarah .sejarah-gallery.three-grid img:not(:first-child) {
+      height: 165px;
+    }
+
+    /* FOTO 2022 + KLIPING */
+    #sejarah .chili-gallery {
+      position: relative;
+      padding-bottom: 45px;
+    }
+
+    #sejarah .chili-gallery .chili-main {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+      background: #eef1ec;
+    }
+
+    #sejarah .chili-gallery .newspaper {
+      position: absolute;
+      width: 43%;
+      height: 155px;
+      object-fit: cover;
+      right: -8px;
+      bottom: 0;
+      border: 5px solid #ffffff;
+      border-radius: 9px;
+      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.16);
+      transform: rotate(4deg);
+      background: #eef1ec;
+    }
+
+    @media (max-width: 768px) {
+      #sejarah .sejarah-timeline::before {
+        left: 10px;
+      }
+
+      #sejarah .sejarah-item {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px 0 35px 35px;
+      }
+
+      #sejarah .sejarah-item::before {
+        left: 1px;
+        top: 25px;
+        width: 15px;
+        height: 15px;
+      }
+
+      #sejarah .sejarah-year {
+        font-size: 29px;
+        margin-bottom: 8px;
+      }
+
+      #sejarah .sejarah-content h3 {
+        font-size: 18px;
+      }
+
+      #sejarah .sejarah-content p {
+        font-size: 15px;
+        line-height: 1.75;
+      }
+
+      #sejarah .sejarah-gallery {
+        width: 100%;
+        gap: 8px;
+      }
+
+      #sejarah .sejarah-gallery img,
+      #sejarah .sejarah-gallery.three-grid img:not(:first-child) {
+        height: 130px;
+        border-radius: 10px;
+      }
+
+      #sejarah .sejarah-gallery .main-image,
+      #sejarah .sejarah-gallery.three-grid img:first-child {
+        height: 195px;
+      }
+
+      #sejarah .chili-gallery {
+        width: 100%;
+        margin-top: 8px;
+        padding-bottom: 35px;
+        padding-right: 5px;
+      }
+
+      #sejarah .chili-gallery .chili-main {
+        height: 220px;
+      }
+
+      #sejarah .chili-gallery .newspaper {
+        width: 43%;
+        height: 115px;
+        right: 0;
+        bottom: 0;
+        border-width: 4px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      #sejarah .sejarah-content p {
+        font-size: 14px;
+      }
+
+      #sejarah .sejarah-gallery .main-image,
+      #sejarah .sejarah-gallery.three-grid img:first-child {
+        height: 165px;
+      }
+
+      #sejarah .chili-gallery .chili-main {
+        height: 180px;
+      }
+    }
+  </style>
 </head>
-<!-- 1. Di <body>: cegah scroll horizontal di mobile & tablet -->
 <body class="bg-kwtMuted text-kwtTextBody font-sans antialiased overflow-x-hidden selection:bg-kwtAccent selection:text-white">
 
   <!-- ========================================== -->
@@ -107,10 +334,9 @@
           <a href="#ekosistem" class="text-sm font-medium text-emerald-100 hover:text-kwtWarn transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-kwtWarn hover:after:w-full after:transition-all">
             Ekosistem Sirkular
           </a>
-           <a href="#reservasi" class="text-sm font-medium text-emerald-100 hover:text-kwtWarn transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-kwtWarn hover:after:w-full after:transition-all">
+          <a href="#reservasi" class="text-sm font-medium text-emerald-100 hover:text-kwtWarn transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-kwtWarn hover:after:w-full after:transition-all">
             Pendaftaran Eduwisata
           </a>
-  
         </nav>
 
         <!-- Mobile Burger Menu Button -->
@@ -213,174 +439,162 @@
   </section>
 
 
-<!-- ========================================== -->
-<!-- BAGIAN C: SECTION 2 - DIGITAL STORYTELLING -->
-<!-- ========================================== -->
-<section id="sejarah" class="py-20 bg-white relative">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <!-- ========================================== -->
+  <!-- BAGIAN C: SECTION 2 - DIGITAL STORYTELLING -->
+  <!-- ========================================== -->
+  <section id="sejarah" class="py-20 bg-white relative">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-kwtAccent font-bold text-sm uppercase tracking-widest block mb-2">Sejarah Perjalanan</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-kwtTextDark">
+          Dari Pekarangan Rumah Menjadi Lumbung Pangan & Edukasi
+        </h2>
+        <div class="w-20 h-1 bg-kwtWarn mx-auto my-4 rounded-full"></div>
+        <p class="text-kwtTextBody text-center sm:text-lg">
+          Berbekal semangat gotong royong, gerakan kecil yang kami rawat sejak awal kini bertumbuh menjadi ruang pemberdayaan perempuan sekaligus pusat pembelajaran pertanian terpadu.
+        </p>
+      </div>
 
-    <!-- Section Header -->
-    <div class="text-center max-w-3xl mx-auto mb-16">
-      <span class="text-kwtAccent font-bold text-sm uppercase tracking-widest block mb-2">Sejarah Perjalanan</span>
-      <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-kwtTextDark">
-        Dari Pekarangan Rumah Menjadi Lumbung Pangan & Edukasi
-      </h2>
-      <div class="w-20 h-1 bg-kwtWarn mx-auto my-4 rounded-full"></div>
-      <p class="text-kwtTextBody text-center sm:text-lg">
-        Setiap perubahan besar selalu bermula dari niat baik untuk saling menguatkan.
-      </p>
-    </div>
+      <!-- Vertical Editorial Timeline -->
+      <div class="sejarah-timeline">
 
-    <!-- Storytelling Chapters Container -->
-    <div class="space-y-14 sm:space-y-20">
-
-      <!-- TIMELINE 1: Foto Kiri (Mobile & Desktop), Teks Mengalir di Samping Lalu Bawah -->
-      <article class="flow-root">
-        <div class="lg:grid lg:grid-cols-12 lg:gap-10 lg:items-center">
-          <div class="float-left w-[45%] mr-3.5 mb-2 lg:float-none lg:w-full lg:mr-0 lg:mb-0 lg:col-span-5">
-            <div class="h-32 sm:h-48 lg:h-64 rounded-2xl overflow-hidden bg-stone-100">
-              <div id="timelineSlider2018" class="flex h-full overflow-x-hidden scroll-smooth">
-                <img
-                  src="images/foto_9.jpeg"
-                  alt="Lahirnya KWT Mekar Lestari 1"
-                  class="w-full h-full shrink-0 object-cover"
-                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
-                />
-                <img
-                  src="images/foto_2.jpeg"
-                  alt="Lahirnya KWT Mekar Lestari 2"
-                  class="w-full h-full shrink-0 object-cover"
-                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
-                />
-              </div>
-            </div>
-          </div>
-
-          <div class="lg:col-span-7">
-            <h3 class="font-heading font-bold text-sm sm:text-xl text-kwtTextDark mb-2">
-              Awal Langkah KWT Mekar Lestari
-            </h3>
-            <p class="text-stone-600 text-xs sm:text-base leading-relaxed mb-2.5">
-              Berawal dari pertemuan warga Padukuhan Kwarasan, Nogotirto, muncul tekad bersama untuk menjadikan pekarangan rumah sebagai lumbung kedua pemenuhan gizi keluarga.
+        <!-- TIMELINE ITEM 1 (2018) -->
+        <article class="sejarah-item">
+          <div class="sejarah-content">
+            <div class="sejarah-year">2018</div>
+            <h3>Awal Langkah KWT Mekar Lestari</h3>
+            <p>
+              Berawal dari pertemuan warga Padukuhan Kwarasan, Nogotirto, muncul tekad bersama untuk menjadikan pekarangan rumah sebagai lumbung kedua pemenuhan gizi keluarga. 
               Pada 9 September 2018, kami resmi melembagakan gerakan ini di bawah kepemimpinan Ibu Riyanti dengan nama Kelompok Wanita Tani (KWT) Mekar Lestari.
             </p>
-            <p class="text-stone-600 text-xs sm:text-base leading-relaxed">
+            <p>
               Berazaskan kekeluargaan, maju bersama, dan migunani, wadah ini kami buka bagi ibu-ibu dan remaja putri untuk belajar budidaya sayur, tanaman obat keluarga (TOGA), hingga mengolah hasil panen demi kesejahteraan bersama.
             </p>
           </div>
-        </div>
-      </article>
 
-      <!-- TIMELINE 2: Foto Kanan di Mobile (Teks di Kiri Lalu Bawah), Foto Kanan di Desktop -->
-      <article class="flow-root">
-        <div class="lg:grid lg:grid-cols-12 lg:gap-10 lg:items-center">
-          <div class="float-right w-[45%] ml-3.5 mb-2 lg:float-none lg:w-full lg:ml-0 lg:mb-0 lg:col-span-5 lg:order-2">
-            <div class="h-32 sm:h-48 lg:h-64 rounded-2xl overflow-hidden bg-stone-100">
-              <div id="timelineSlider2022" class="flex h-full overflow-x-hidden scroll-smooth">
-                <img
-                  src="images/foto_3.jpeg"
-                  alt="Juara 2 Lomba Tanam Cabai Bupati Cup 1"
-                  class="w-full h-full shrink-0 object-cover"
-                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80';"
-                />
-              </div>
-            </div>
+          <div class="sejarah-gallery">
+            <img 
+              class="main-image"
+              src="images/foto_9.jpeg" 
+              alt="Lahirnya KWT Mekar Lestari 1" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
+            />
+            <img 
+              src="images/foto_2.jpeg" 
+              alt="Lahirnya KWT Mekar Lestari 2" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
+            />
+            <img 
+              src="images/foto_2.jpeg" 
+              alt="Budidaya sayur dan TOGA KWT Mekar Lestari" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
+            />
           </div>
+        </article>
 
-          <div class="lg:col-span-7 lg:order-1">
-            <h3 class="font-heading font-bold text-sm sm:text-xl text-kwtTextDark mb-2">
-              Lomba Tanam Cabai Bupati Cup 2022
-            </h3>
-            <p class="text-stone-600 text-xs sm:text-base leading-relaxed mb-2.5">
+        <!-- TIMELINE ITEM 2 (2022) -->
+        <article class="sejarah-item">
+          <div class="sejarah-content">
+            <div class="sejarah-year">2022</div>
+            <h3>Juara 2 Lomba Tanam Cabai Bupati Cup</h3>
+            <p>
               Sejalan dengan tekad kami untuk menjadi kelompok yang mandiri, kreatif, dan inovatif, kami terus mengasah keterampilan budidaya melalui pendampingan intensif dari Dinas Pertanian Kabupaten Sleman.
             </p>
-            <p class="text-stone-600 text-xs sm:text-base leading-relaxed">
+            <p>
               Ketekunan dan kekompakan ibu-ibu di kebun akhirnya membuahkan hasil manis lewat raihan Juara 2 Lomba Tanam Cabai Bupati Cup tingkat Kabupaten Sleman. Prestasi ini menjadi penyemangat bagi kami bahwa kerja sama dari rumah mampu melahirkan karya yang membanggakan warga Kwarasan.
             </p>
           </div>
-        </div>
-      </article>
 
-      <!-- TIMELINE 3: Foto Kiri (Mobile & Desktop), Teks Mengalir di Samping Lalu Bawah -->
-      <article class="flow-root">
-        <div class="lg:grid lg:grid-cols-12 lg:gap-10 lg:items-center">
-          <div class="float-left w-[45%] mr-3.5 mb-2 lg:float-none lg:w-full lg:mr-0 lg:mb-0 lg:col-span-5">
-            <div class="h-32 sm:h-48 lg:h-64 rounded-2xl overflow-hidden bg-stone-100">
-              <div id="timelineSliderKebangkitan" class="flex h-full overflow-x-hidden scroll-smooth">
-                <img
-                  src="images/foto_4.jpeg"
-                  alt="Ujian Resiliensi Babat Alas Ulang 3"
-                  class="w-full h-full shrink-0 object-cover"
-                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
-                />
-              </div>
-            </div>
+          <div class="chili-gallery">
+            <img 
+              class="chili-main"
+              src="images/foto_3.jpeg" 
+              alt="Juara 2 Lomba Tanam Cabai Bupati Cup" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80';"
+            />
+            <img 
+              class="newspaper"
+              src="images/foto_10.jpeg" 
+              alt="Kliping berita prestasi Lomba Tanam Cabai Bupati Cup" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
+            />
           </div>
+        </article>
 
-          <div class="lg:col-span-7">
-            <h3 class="font-heading font-bold text-sm sm:text-xl text-kwtTextDark mb-2">
-              “Babat Alas” Ulang Menuju Pertanian Terpadu
-            </h3>
-            <p class="text-stone-600 text-xs sm:text-base leading-relaxed mb-2.5">
-              Memasuki pertengahan tahun 2023, kami memberanikan diri melangkah ke babak baru dengan menata lahan Tanah Kas Desa (TKD) seluas 1.200 m² di samping Balai RW 09 Kwarasan.
-              Perjuangan “babat alas” ulang ini dapat terwujud berkat fasilitasi Pemerintah Kalurahan Nogotirto serta dukungan pendampingan dari Dinas Pertanian dan BAZNAS Sleman.
+        <!-- TIMELINE ITEM 3 (2023) -->
+        <article class="sejarah-item">
+          <div class="sejarah-content">
+            <div class="sejarah-year">2023</div>
+            <h3>"Babat Alas" Ulang di Lahan TKD</h3>
+            <p>
+              Memasuki pertengahan tahun 2023, kami memberanikan diri melangkah ke babak baru dengan menata lahan Tanah Kas Desa (TKD) seluas 1.200 m² di samping Balai RW 09 Kwarasan. 
+              Perjuangan "babat alas" ulang ini dapat terwujud berkat fasilitasi Pemerintah Kalurahan Nogotirto serta dukungan pendampingan dari Dinas Pertanian dan BAZNAS Sleman.
             </p>
-            <p class="text-stone-600 text-xs sm:text-base leading-relaxed">
+            <p>
               Dari lahan yang kami buka dan bersihkan bergotong royong, perlahan kami memadukan kebun hortikultura dan peternakan ayam petelur sebagai ekosistem pertanian terpadu.
             </p>
           </div>
-        </div>
-      </article>
 
-      <!-- TIMELINE 4: Foto Kanan di Mobile (Teks di Kiri Lalu Bawah), Foto Kanan di Desktop -->
-      <article class="flow-root">
-        <div class="lg:grid lg:grid-cols-12 lg:gap-10 lg:items-center">
-          <div class="float-right w-[45%] ml-3.5 mb-2 lg:float-none lg:w-full lg:ml-0 lg:mb-0 lg:col-span-5 lg:order-2">
-            <div class="h-32 sm:h-48 lg:h-64 rounded-2xl overflow-hidden bg-stone-100">
-              <div id="timelineSliderEduwisata" class="flex h-full overflow-x-hidden scroll-smooth">
-                <img
-                  src="images/foto_13.jpeg"
-                  alt="Eduwisata Anak Mengenal Benih"
-                  class="w-full h-full shrink-0 object-cover"
-                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80';"
-                />
-                <img
-                  src="images/foto_14.jpeg"
-                  alt="Eduwisata Anak Menanam Tanaman"
-                  class="w-full h-full shrink-0 object-cover"
-                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
-                />
-                <img
-                  src="images/foto_15.jpeg"
-                  alt="Eduwisata Anak Perawatan dan Panen"
-                  class="w-full h-full shrink-0 object-cover"
-                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
-                />
-              </div>
-            </div>
+          <div class="sejarah-gallery three-grid">
+            <img 
+              src="images/foto_11.jpeg" 
+              alt="Ujian Resiliensi Babat Alas Ulang 1" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=80';"
+            />
+            <img 
+              src="images/foto_12.jpeg" 
+              alt="Ujian Resiliensi Babat Alas Ulang 2" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
+            />
+            <img 
+              src="images/foto_4.jpeg" 
+              alt="Ujian Resiliensi Babat Alas Ulang 3" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
+            />
           </div>
+        </article>
 
-          <div class="lg:col-span-7 lg:order-1">
-            <h3 class="font-heading font-bold text-sm sm:text-xl text-kwtTextDark mb-2">
-              Membuka Ruang Eduwisata Ramah Anak
-            </h3>
-            <p class="text-stone-600 text-xs sm:text-base leading-relaxed mb-2.5">
-              Kebun yang kami rawat sehari-hari rupanya menarik perhatian banyak TK dan SD di sekitar Gamping untuk mengajak siswanya belajar langsung di alam.
+        <!-- TIMELINE ITEM 4 (2026) -->
+        <article class="sejarah-item">
+          <div class="sejarah-content">
+            <div class="sejarah-year">2026</div>
+            <h3>Membuka Ruang Eduwisata Ramah Anak</h3>
+            <p>
+              Kebun yang kami rawat sehari-hari rupanya menarik perhatian banyak TK dan SD di sekitar Gamping untuk mengajak siswanya belajar langsung di alam. 
               Menyambut antusiasme tersebut, pada tahun 2026 bersama tim pendamping menyusun kurikulum eduwisata yang disesuaikan dengan jenjang usia anak.
             </p>
-            <p class="text-stone-600 text-xs sm:text-base leading-relaxed">
+            <p>
               Mulai dari mengenal tanaman, menanam bibit, memanen sayur, hingga memberi makan ternak dan ikan, kami berharap kebun ini terus tumbuh sebagai ruang belajar hidup yang migunani bagi generasi masa depan.
             </p>
           </div>
-        </div>
-      </article>
+
+          <div class="sejarah-gallery three-grid">
+            <img 
+              src="images/foto_13.jpeg" 
+              alt="Eduwisata Anak Mengenal Benih" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80';"
+            />
+            <img 
+              src="images/foto_14.jpeg" 
+              alt="Eduwisata Anak Menanam Tanaman" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80';"
+            />
+            <img 
+              src="images/foto_15.jpeg" 
+              alt="Eduwisata Anak Perawatan dan Panen" 
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80';"
+            />
+          </div>
+        </article>
+
+      </div>
 
     </div>
+  </section>
 
-  </div>
-</section>
-  
-  
+
   <!-- ========================================== -->
   <!-- BAGIAN D: SECTION 3 - KATALOG ZONA EKOSISTEM-->
   <!-- ========================================== -->
@@ -423,7 +637,7 @@
             </div>
             <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between text-xs text-emerald-700 font-semibold">
               <span><i class="fa-solid fa-leaf mr-1"></i> Pangan Pilihan</span>
-          </div>
+            </div>
           </div>
         </div>
 
@@ -507,26 +721,6 @@
     </div>
   </section>
 
-  <script>
-    function mulaiAutoGeser(idSlider, jedaMs = 3500) {
-      const el = document.getElementById(idSlider);
-      if (!el) return;
-
-      setInterval(() => {
-        const batasMaks = el.scrollWidth - el.clientWidth - 2;
-          if (el.scrollLeft >= batasMaks) {
-            el.scrollTo({ left: 0, behavior: "smooth" });
-          } else {
-            el.scrollBy({ left: el.clientWidth, behavior: "smooth" });
-          }
-        }, jedaMs);
-      }
-
-    mulaiAutoGeser("timelineSlider2018", 5000);
-    mulaiAutoGeser("timelineSlider2022", 5000);
-    mulaiAutoGeser("timelineSliderKebangkitan", 5000);
-    mulaiAutoGeser("timelineSliderEduwisata", 5000);
-  </script>
 
   <!-- ========================================== -->
   <!-- BAGIAN E: FORM RESERVASI & CALENDAR SECTION -->
@@ -763,7 +957,7 @@
 
       <!-- Bottom Copyright Bar -->
       <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-emerald-300/70 gap-4">
-        <p>&copy; 2026 KWT Mekar Lestari Kwarasan. Hak Cipta Dilindungi Undang-Undang.</p>
+        <p>© 2026 KWT Mekar Lestari Kwarasan. Hak Cipta Dilindungi Undang-Undang.</p>
         <p class="flex items-center gap-1">
           <span>Dikembangkan bersama DAFILA UNJAYA</span>
         </p>
